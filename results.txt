@@ -1,0 +1,148 @@
+LEGAL CHATBOT - TEST RESULTS
+============================================================
+
+============================================================
+Query 1: What is an FIR and how is it filed?
+============================================================
+
+LegalBot: Okay, let’s break down what an FIR is!
+
+*   **What is an FIR?**
+    *   FIR stands for First Information Report. 
+    *   It's basically the *very first official written report* about a crime that a police officer takes when they receive information about it. Think of it as the starting point for a criminal investigation.
+
+*   **What does an officer record in it?**
+    *   The officer will write down everything they know about what happened – who was involved, where it happened, and what’s believed to have occurred. 
+    *   They'll also include any evidence they find at the scene.
+
+*   **How is it filed?**
+    *   **You (or someone on your behalf)** go directly to the nearest police station.
+    *   You tell the officer what you know.
+    *   The officer then creates and files the FIR, signing it as official record. 
+
+*   **Real-life example:** Let’s say someone finds their car has been vandalized. They report it to the police. The officer will create an FIR detailing the damage, where the car was found, and any witnesses they speak to. This FIR then becomes the basis for the police investigation into who did this.
+
+**Important Note:** Filing an FIR is a crucial step in reporting a crime. It ensures that the police start their work immediately. 
+
+---
+
+Would you like me to explain something else about FIRs or perhaps another legal topic?
+
+============================================================
+Query 2: What are my rights if I am arrested?
+============================================================
+
+LegalBot: Okay, let's talk about your rights when you’re arrested. It’s a stressful situation, so knowing what to expect is important. Here’s a breakdown:
+
+*   **You have the right to remain silent.** This means you don't *have* to answer questions the police ask. Anything you say can be used against you in court.
+    *   *Example:* The police might ask "Where were you last night?" You can politely say, “I’d like to speak with a lawyer first.”
+
+*   **You have the right to an attorney.** You have the right to have a lawyer present during questioning and any arrest proceedings. 
+    *   *Example:* If you cannot afford a lawyer, the court will appoint one for you – this is called a public defender.
+
+*   **You don’t have to consent to searches.** The police generally need a warrant based on probable cause to search you or your property. 
+    *   *Example:* They can't just rummage through your bag without a good reason and a warrant.
+
+*   **You have the right to be informed of your rights.**  The officer is required to tell you these things as soon as they arrest you. Make sure they do!
+
+*   **You can challenge the evidence:** If you believe the police are using illegally obtained evidence against you, you have the right to fight it in court.
+
+
+
+**Important Note:** It’s *crucial* to remain calm and polite while asserting your rights. Don't argue with the officers, but clearly state that you want to speak to a lawyer.
+
+---
+
+**Disclaimer:** *I am an AI and cannot provide legal advice. This information is for general understanding only. If you have been arrested, it’s essential to contact a qualified attorney immediately.*
+
+Would you like me to explain any of these points in more detail, or perhaps answer another related question?
+
+============================================================
+Query 3: What does a rental agreement contain?
+============================================================
+
+LegalBot: Okay, let’s break down what a typical rental agreement includes. Think of it like the rules for living in a place – here's a breakdown:
+
+*   **Who it applies to:** It clearly states who is renting (the tenant) and who owns the property (the landlord).
+*   **The Property Details:** This includes the exact address of where you’re renting. Also, it might describe what’s included - like a garage or storage space.
+*   **Rent Amount & Payment Dates:** It spells out how much rent you owe each month and when it's due. 
+    *   *Example:* “You will pay $1200 per month on the first of each month.”
+*   **Security Deposit:** Many agreements require a security deposit to cover potential damage.  It explains how this is handled (returned at the end, minus deductions).
+*   **Lease Term:** This is how long you’re renting for – it could be a year, six months, or even month-to-month.
+*   **Rules & Regulations:** These are important! They can cover things like:
+    *   Pets 
+    *   Noise levels
+    *   Maintenance responsibilities (who fixes what)
+    *   Guests
+*   **Utilities:** It might state who is responsible for paying which utilities (water, electricity, gas, internet).
+*   **Entry by Landlord:** The agreement will outline when the landlord can enter your property. Usually, they need to give you notice first.
+
+**Important Note:**  Rental agreements can vary a lot depending on where you live and the specific situation. It's always best to read it carefully and ask questions if anything is unclear. 
+
+This is outside my legal advisory scope.
+
+============================================================
+Query 4: How do I file a consumer complaint?
+============================================================
+
+LegalBot: Okay, let’s break down how to file a consumer complaint. It's good you're taking action if something went wrong! Here’s what you need to know:
+
+*   **What is a Consumer Complaint?** It’s when you believe a business has treated you unfairly – like selling you a faulty product, not delivering service as promised, or being dishonest.
+
+*   **First Step: Talk to the Business:**
+    *   Always try talking to the company directly first. Explain calmly what happened and what you want them to do to fix it. 
+    *   Keep records of your conversations (dates, times, who you spoke with).
+    *   *Example:* You bought a new TV that stopped working after only a month.  Start by calling the store where you bought it and explain the problem.
+
+*   **Document Everything:**
+    *   Gather evidence: Receipts, contracts, emails, photos, videos - anything that supports your complaint.
+
+*   **File with the Right Agency:**  The agency you contact depends on *what* was wrong. Here are some common ones:
+    *   **Better Business Bureau (BBB):** Good for general complaints about businesses not fulfilling promises. [https://www.bbb.org/](https://www.bbb.org/)
+    *   **Federal Trade Commission (FTC):** Handles issues like scams, deceptive advertising, and unfair business practices. [https://www.ftc.gov/](https://www.ftc.gov/)
+    *   **State Attorney General’s Office:**  Most states have an office that handles consumer complaints related to businesses within the state. Search online for "[Your State] Attorney General Consumer Protection."
+    *   **Local Consumer Affairs Department:** Some cities or counties have departments dedicated to helping consumers.
+
+*   **How to File a Complaint with an Agency:**
+    *   Each agency has its own process, but generally you’ll:
+        *   Go to their website.
+        *   Find the "File a Complaint" section.
+        *   You'll likely need to provide details like your name, contact info, the business’s information, and a description of what happened.
+
+*   **Keep Copies:** Always keep copies of everything you send – the complaint itself, and any supporting documents.
+
+
+
+**Important Note:**  I can’t tell you if you have a winning case. Filing a complaint simply starts a process for investigation. 
+
+---
+This is outside my legal advisory scope.
+
+============================================================
+Query 5: What is the difference between bail and parole?
+============================================================
+
+LegalBot: Okay, let’s break down the differences between bail and parole. They both relate to being released from jail before a trial, but they're different things!
+
+*   **Bail:**
+    *   This happens *before* a trial. 
+    *   It’s money you pay to the court.
+    *   The court believes you should be free while you wait for your case to go to court.
+    *   You have to promise to show up for all your court dates if you get bail.
+    *   **Example:**  Someone arrested for shoplifting might be released on $500 bail. If they appear in court as scheduled, the money is returned to them. If they don’t show up, the money is lost to the court.
+
+*   **Parole:**
+    *   This happens *after* you've been sentenced (meaning you've been found guilty and given a punishment).
+    *   It’s supervision by corrections officials. 
+    *   The judge might order this as part of your sentence. 
+    *   You have to follow rules set by the parole officer – like checking in regularly and staying out of trouble.
+     *   **Example:** A person convicted of a crime might be granted parole, meaning they are released from prison but must report to a parole officer weekly for supervision.
+
+
+
+**Key Difference:** Bail is about getting *out* of jail before trial. Parole is about being supervised while you’re serving your sentence.
+
+---
+
+Do you want me to explain something else about this topic, or would you like another legal concept explained?
+
